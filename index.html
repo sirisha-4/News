@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>News App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>📰 News App</h1>
+
+    <input type="text" id="search" placeholder="Search news...">
+    <button onclick="getNews()">Search</button>
+    <button onclick="toggleDark()">🌙 Dark Mode</button>
+
+    <div class="categories">
+        <button onclick="getCategory('general')">General</button>
+        <button onclick="getCategory('technology')">Technology</button>
+        <button onclick="getCategory('sports')">Sports</button>
+        <button onclick="getCategory('business')">Business</button>
+        <button onclick="getCategory('health')">Health</button>
+    </div>
+
+    <div id="news"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

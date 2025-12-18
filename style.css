@@ -1,0 +1,51 @@
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+    margin: 0;
+}
+
+.container {
+    max-width: 700px;
+    margin: auto;
+    text-align: center;
+}
+
+input {
+    width: 70%;
+    padding: 8px;
+}
+
+button {
+    padding: 8px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.categories button {
+    background: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.news-card {
+    background: white;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.news-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Dark Mode */
+.dark {
+    background: #121212;
+    color: white;
+}
+
+.dark .news-card {
+    background: #1e1e1e;
+}
